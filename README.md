@@ -8,14 +8,15 @@ Software Engineer
 ### Some of it helps.
 
 **Social Impact**
-- **[Transliterator](https://github.com/shoraLBRT/Transliterator)** `v0.1.0` — turns Arabic into Russian Cyrillic: phonology, tajweed and all `C#` `HTML/CSS` · **[live](https://shoralbrt.github.io/Transliterator)**
+- **[Transliterator](https://github.com/shoraLBRT/Transliterator)** `v0.3.0` — turns Arabic into Russian Cyrillic: phonology, tajweed and all `C#` `HTML/CSS` · **[live](https://qurantranslit.com)**
 - **[RISL](https://github.com/shoraLBRT/RISL)** `v1.0` — Russian Islamic Sign Language dictionary, charity fund's web-app `C#` `Blazor` · **[live](https://risl.onrender.com/)**
-- **[mktba](https://github.com/shoraLBRT/mktba)** `WIP` — based on WikiWeaver, a multi-scholar Islamic wiki `C#` `React`
+- **[mktba](https://github.com/shoraLBRT/mktba)** `v0.1.0` — based on WikiWeaver, a multi-scholar Islamic wiki `C#` `React`
+- **[kitabber](https://github.com/shoraLBRT/kitabber)** `WIP` — ethical, text-first platform for long reads and articles, with a Telegram channel bridge `C#` `Vue`
 - **[WikiWeaver](https://github.com/shoraLBRT/WikiWeaver)** `MVP` — template for a multi-paragraph wiki `C#` `React`
 
 **Code Impact**
-- **[ritocode](https://github.com/shoraLBRT/ritocode)** `v0.1.0` — practise code review on real code, learn architect-level code quality `C#` `React`
-- **[habze](https://github.com/shoraLBRT/habze)** `v1.0.1` — one way of working for agent-built projects: standard, session skills, adoption tools `JavaScript`
+- **[ritocode](https://github.com/shoraLBRT/ritocode)** `v0.1.0` — catalogue of what breaks in AI-written code and a trainer to spot it `C#` `React`
+- **[habze](https://github.com/shoraLBRT/habze)** `v1.0.1` — one way of working for agent-built projects: commits, versioning, shared CI, adoption skill `JavaScript`
 
 **Trashcan**
 - **[Dota 2 Lore Map](https://github.com/shoraLBRT/dota-lore-map)** `v0.4.0` — interactive map of the Dota 2 world: regions, heroes, art and cinematics `TypeScript` `React` · **[live](https://shoralbrt.github.io/dota-lore-map/)**
